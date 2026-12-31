@@ -4,7 +4,7 @@
 
 # uplAIvel by abdt
 
-**Android · v0.18 (Build 18) · Privater Test / Private testing**
+**Android · v0.18 (Build 18) · Interner Test / Internal testing**
 
 ## Deutsch
 
@@ -20,8 +20,8 @@ Planned app integrations will let you hand off tasks to smartphone apps you choo
 
 ## Dokumente / Documents
 
-- [Produktbeschreibung v1.0 · Deutsch (PDF)](docs/uplAIvel_Onepager_v1.0_DE.pdf)
-- [Product overview v1.0 · English (PDF)](docs/uplAIvel_Onepager_v1.0_EN.pdf)
+- [Produktbeschreibung v1.0.1 · Deutsch (PDF)](docs/uplAIvel_Onepager_v1.0.1_DE.pdf)
+- [Product overview v1.0.1 · English (PDF)](docs/uplAIvel_Onepager_v1.0.1_EN.pdf)
 - [Versionshistorie / Development changelog](CHANGELOG.md)
 
 © 2026 by abdt · [Rechte / Rights](NOTICE.md)
