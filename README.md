@@ -4,7 +4,7 @@
 
 # uplAIvel by abdt
 
-**Android · v0.18 (Build 18) · Interner Test / Internal testing**
+**Android · v0.38 (Build 38) · Interner Test / Internal testing**
 
 ## Deutsch
 
