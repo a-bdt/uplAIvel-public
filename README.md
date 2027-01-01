@@ -1,27 +1,44 @@
 <div align="center">
-  <img src="docs/assets/uplAIvel.png" alt="uplAIvel · Your AI. Next level." width="180">
+
+<img src="docs/assets/uplAIvel.png" alt="uplAIvel · Your AI. Next level." width="180">
+
+# uplAIvel
+
+**Your AI. Next level.**
+
+*Software by ABDT.*
+
 </div>
 
-# uplAIvel by abdt
+---
 
-**Android · v0.38 (Build 38) · Interner Test / Internal testing**
+## What you can do with uplAIvel
+
+**Android · v0.38 · Build 38 · Internal testing**
+
+uplAIvel aims to make the AI app you already use your personal **voice-activated AI assistant**. The private Android prototype tests starting ChatGPT Voice with a phrase enrolled on the device. Build 38 provides two separate sets of local wake-phrase and control recordings for testing. Free choice of a personal spoken wake phrase remains a development goal.
+
+[Development history](CHANGELOG.md) · [Privacy in English](PRIVACY-EN.md) · [Datenschutz](PRIVACY-DE.md)
 
 ## Deutsch
 
-uplAIvel soll die KI-Anwendung, die Du bereits nutzt, zu Deinem persönlichen **KI-Assistenten auf Zuruf** machen. Der aktuelle Android-Prototyp prüft den Sprachstart von ChatGPT mit einer lokal eingelernten Aktivierungsphrase. In dokumentierten Versuchen gelang der Sprachstart. Wie zuverlässig die Erkennung bei Umgebungsgeräuschen ist, wird weiter geprüft.
+uplAIvel soll die KI-Anwendung, die du bereits nutzt, zu deinem persönlichen **KI-Assistenten auf Zuruf** machen. Der private Android-Prototyp prüft den Sprachstart von ChatGPT mit einer lokal eingelernten Aktivierungsphrase. Build 38 bietet zwei getrennte Reihen für lokale Weckwort- und Kontrollaufnahmen. Die frei eingesprochene persönliche Aktivierungsphrase bleibt ein Entwicklungsziel. [Versionshinweise zu Build 38](RELEASE-NOTES-Build38.md)
 
-Die geplante App-Anbindung soll Aufträge an die Smartphone-Apps übergeben, die Du dafür freigibst. uplAIvel ist auf Datensparsamkeit ausgelegt. Das Produktkonzept sieht lokale Datenhaltung vor und nutzt Online-Dienste nur auf Deinen ausdrücklichen Wunsch. Für uplAIvel sind kein eigenes Konto, kein eigener Cloud-Dienst und kein Abo vorgesehen.
+## Project overview / Produktbeschreibung
 
-## English
-
-uplAIvel aims to make the AI app you already use your personal **voice-activated AI assistant**. The current Android prototype tests starting ChatGPT Voice with a wake phrase enrolled on the device. Voice start succeeded in documented trials. Recognition reliability in background noise is still being tested.
-
-Planned app integrations will let you hand off tasks to smartphone apps you choose to authorize. uplAIvel is designed to minimize data collection and keep data on your device. It will use online services only when you explicitly choose to do so. The uplAIvel product concept requires no separate account, cloud service or subscription.
-
-## Dokumente / Documents
-
-- [Produktbeschreibung v1.0.1 · Deutsch (PDF)](docs/uplAIvel_Onepager_v1.0.1_DE.pdf)
 - [Product overview v1.0.1 · English (PDF)](docs/uplAIvel_Onepager_v1.0.1_EN.pdf)
-- [Versionshistorie / Development changelog](CHANGELOG.md)
+- [Produktbeschreibung v1.0.1 · Deutsch (PDF)](docs/uplAIvel_Onepager_v1.0.1_DE.pdf)
 
-© 2026 by abdt · [Rechte / Rights](NOTICE.md)
+## Planned app integrations / Geplante App-Anbindung
+
+The planned integrations will hand off requests to apps you choose to authorize. The product concept calls for local data storage and use of online services only at your request. It requires no separate uplAIvel account, cloud service or subscription.
+
+Die geplante App-Anbindung soll Aufträge an die von dir freigegebenen Apps übergeben. Das Produktkonzept sieht lokale Datenhaltung und Online-Dienste nur auf deinen Wunsch vor. Für uplAIvel sind kein eigenes Konto, kein eigener Cloud-Dienst und kein Abo vorgesehen.
+
+## Development status / Entwicklungsstand
+
+The Android app is in internal testing. The experimental two-stage wake-phrase detector has been tested offline. Live acceptance is pending. See the [development history](CHANGELOG.md) for the status of each build.
+
+Die Android-App befindet sich im internen Test. Die experimentelle Zweistufen-Erkennung wurde offline geprüft. Die Abnahme im Livebetrieb steht aus.
+
+[Rights / Rechte](NOTICE.md)
