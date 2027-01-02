@@ -1,8 +1,14 @@
 # uplAIvel development changelog
 
-uplAIvel tests starting a voice conversation with the AI app you already use. The entries below describe internal Android test builds and selected device checks through **v0.45 (Build 45)**. Public Android downloads are not available at this stage.
+uplAIvel tests starting a voice conversation with the AI app you already use. The entries below describe internal Android test builds and selected device checks through **v0.46 (Build 46)**. Public Android downloads are not available at this stage.
 
-[Project overview](README.md) · [Deutsch zum aktuellen Build](RELEASE-NOTES-Build45.md)
+[Project overview](README.md) · [Deutsch zum aktuellen Build](RELEASE-NOTES-Build46.md)
+
+## v0.46 · Build 46 · Internal candidate
+
+[English release notes](RELEASE-NOTES-Build46-EN.md) · [Deutsche Versionshinweise](RELEASE-NOTES-Build46.md)
+
+Added a temporary wake window and an opt-in Android assistant route for background launch. Local checks passed. The Fold lock-screen and repeat-launch tests are pending.
 
 ## v0.45 · Build 45 · Internal testing
 

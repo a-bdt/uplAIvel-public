@@ -5,17 +5,17 @@
 
 # What you can do with uplAIvel
 
-**Android · v0.45 · Build 45 · Internal testing**
+**Android · v0.46 · Build 46 · Internal candidate**
 
-uplAIvel aims to make the AI app you already use your personal **voice-activated AI assistant**. The private Android prototype tests starting ChatGPT Voice with a phrase enrolled on the device. Build 44 tests guided on-device enrolment for “Hey Chatty”, continuous listening and automatic Bluetooth microphone selection. Build 45 improves recording retries and control recording management. Free choice of a personal spoken wake phrase remains a development goal.
+uplAIvel aims to make the AI app you already use your personal **voice-activated AI assistant**. The private Android prototype tests starting ChatGPT Voice with a phrase enrolled on the device. Build 44 tests guided on-device enrolment for “Hey Chatty”, continuous listening and automatic Bluetooth microphone selection. Build 46 prepares an optional Android assistant route for background launch. Device testing is pending. Free choice of a personal spoken wake phrase remains a development goal.
 
-[Development history](CHANGELOG.md) · [Build 45 release notes](RELEASE-NOTES-Build45-EN.md) · [FAQ](FAQ.md) · [Privacy in English](PRIVACY-EN.md) · [Datenschutz](PRIVACY-DE.md) · [Legal notice / Impressum](IMPRINT.md) · [Licenses / Lizenzen](LICENSES.md)
+[Development history](CHANGELOG.md) · [Build 46 release notes](RELEASE-NOTES-Build46-EN.md) · [FAQ](FAQ.md) · [Privacy in English](PRIVACY-EN.md) · [Datenschutz](PRIVACY-DE.md) · [Legal notice / Impressum](IMPRINT.md) · [Licenses / Lizenzen](LICENSES.md)
 
 ## Deutsch
 
 *Digitale Werkzeuge by abdt*
 
-uplAIvel soll die KI-Anwendung, die du bereits nutzt, zu deinem persönlichen **KI-Assistenten auf Zuruf** machen. Der private Android-Prototyp prüft den Sprachstart von ChatGPT mit einer lokal eingelernten Aktivierungsphrase. Build 44 erprobt die geführte Einrichtung für „Hey Chatty“, den Dauerbetrieb und den automatischen Wechsel zum Bluetooth-Mikrofon. Build 45 verbessert die Wiederholung von Aufnahmen und die Verwaltung von Kontrollsätzen. Die frei eingesprochene persönliche Aktivierungsphrase bleibt ein Entwicklungsziel. [Versionshinweise zu Build 45](RELEASE-NOTES-Build45.md)
+uplAIvel soll die KI-Anwendung, die du bereits nutzt, zu deinem persönlichen **KI-Assistenten auf Zuruf** machen. Der private Android-Prototyp prüft den Sprachstart von ChatGPT mit einer lokal eingelernten Aktivierungsphrase. Build 44 erprobt die geführte Einrichtung für „Hey Chatty“, den Dauerbetrieb und den automatischen Wechsel zum Bluetooth-Mikrofon. Build 46 bereitet einen optionalen Android-Assistentenweg für den Start aus dem Hintergrund vor. Die Geräteprüfung steht aus. Die frei eingesprochene persönliche Aktivierungsphrase bleibt ein Entwicklungsziel. [Versionshinweise zu Build 46](RELEASE-NOTES-Build46.md)
 
 ## Project overview / Produktbeschreibung
 
