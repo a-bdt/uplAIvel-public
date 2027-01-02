@@ -1,8 +1,20 @@
 # uplAIvel development changelog
 
-uplAIvel tests starting a voice conversation with the AI app you already use. The entries below describe internal Android test builds and selected device checks through **v0.39 (Build 39)**. Public Android downloads are not available at this stage.
+uplAIvel tests starting a voice conversation with the AI app you already use. The entries below describe internal Android test builds and selected device checks through **v0.41 (Build 41)**. Public Android downloads are not available at this stage.
 
-[Project overview](README.md) · [Deutsch zum aktuellen Build](RELEASE-NOTES-Build39.md)
+[Project overview](README.md) · [Deutsch zum aktuellen Build](RELEASE-NOTES-Build41.md)
+
+## v0.41 · Build 41 · Internal testing
+
+[English release notes](RELEASE-NOTES-Build41-EN.md) · [Deutsche Versionshinweise](RELEASE-NOTES-Build41.md)
+
+The local comparison places the microphone stop button directly below its countdown. The test on the Fold verified both stop controls, in the app and in the Android notification. All 11 automated device checks passed, including selected keyboard, text scaling, narrow layout and landscape checks.
+
+## v0.40 · Build 40 · Internal testing
+
+[English release notes](RELEASE-NOTES-Build40-EN.md) · [Deutsche Versionshinweise](RELEASE-NOTES-Build40.md)
+
+About uplAIvel adds an offline accessibility statement with the current test scope and a contact for reporting barriers. This build improves system status icons and dialog action contrast, marks the language of selected text, and exposes calibration updates to assistive technology.
 
 ## v0.39 · Build 39 · Internal testing
 
@@ -10,7 +22,7 @@ uplAIvel tests starting a voice conversation with the AI app you already use. Th
 
 The home screen focuses on voice activation. Developer options reveal settings, diagnostics and test tools. Privacy, legal notice and licenses follow the shared abdt structure used in HealthBridge.
 
-The shared ZIPA detection core recognized 39 of 40 wake phrases, including 19 of 20 with TV audio, in offline replay on the Fold. None of 45 controls triggered. Live acceptance is pending.
+The shared ZIPA detection core recognized 39 of 40 wake phrases, including 19 of 20 with TV audio, in offline replay on the Fold. None of 45 controls triggered. A second offline run after installation of Build 39 reproduced these counts. Live acceptance is pending.
 
 ## v0.38 · Build 38 · Internal testing
 
