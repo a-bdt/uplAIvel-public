@@ -1,8 +1,16 @@
 # uplAIvel development changelog
 
-uplAIvel tests starting a voice conversation with the AI app you already use. The entries below describe internal Android test builds and selected device checks through **v0.38 (Build 38)**. Public Android downloads are not available at this stage.
+uplAIvel tests starting a voice conversation with the AI app you already use. The entries below describe internal Android test builds and selected device checks through **v0.39 (Build 39)**. Public Android downloads are not available at this stage.
 
-[Project overview](README.md) · [Deutsch zum aktuellen Build](RELEASE-NOTES-Build38.md)
+[Project overview](README.md) · [Deutsch zum aktuellen Build](RELEASE-NOTES-Build39.md)
+
+## v0.39 · Build 39 · Internal testing
+
+[English release notes](RELEASE-NOTES-Build39-EN.md) · [Deutsche Versionshinweise](RELEASE-NOTES-Build39.md)
+
+The home screen focuses on voice activation. Developer options reveal settings, diagnostics and test tools. Privacy, legal notice and licenses follow the shared abdt structure used in HealthBridge.
+
+The shared ZIPA detection core recognized 39 of 40 wake phrases, including 19 of 20 with TV audio, in offline replay on the Fold. None of 45 controls triggered. Live acceptance is pending.
 
 ## v0.38 · Build 38 · Internal testing
 
