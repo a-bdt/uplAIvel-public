@@ -4,7 +4,7 @@
 
 ## Menü und rechtliche Informationen
 
-Die Startseite zeigt die Sprachaktivierung und bei Bedarf den Weg zur Einrichtung. Zusätzliche Einstellungen, Diagnose und Testwerkzeuge erscheinen über „Entwickleroptionen“. Die öffentlichen Menüpunkte für Datenschutz, Kontakt und Impressum folgen der Gliederung von HealthBridge. „Über uplAIvel“ zeigt das gemeinsame abdt-Branding und stellt Quellcode-Lizenz, Drittanbieterhinweise und Modellquellen bereit.
+Die Kopfzeile zeigt links das App-Icon, in der Mitte den uplAIvel-Schriftzug und „Your AI. Next Level.“, rechts das Menüsymbol. Die Startseite zeigt die Sprachaktivierung und bei Bedarf den Weg zur Einrichtung. Zusätzliche Einstellungen, Diagnose und Testwerkzeuge erscheinen über „Entwickleroptionen“. Die öffentlichen Menüpunkte für Datenschutz, Kontakt und Impressum folgen der Gliederung von HealthBridge. „Über uplAIvel“ zeigt das gemeinsame abdt-Branding und stellt Quellcode-Lizenz, Drittanbieterhinweise und Modellquellen bereit.
 
 Das Menü verwendet beschriftete Schaltflächen, zugängliche Überschriften und skalierbaren Text. Die Statusanzeige unterstützt Screenreader-Ankündigungen.
 

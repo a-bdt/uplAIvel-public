@@ -4,7 +4,7 @@
 
 ## Menu and legal information
 
-The home screen shows voice activation and offers setup when needed. Additional settings, diagnostics and test tools are revealed through Developer options. The privacy, contact and legal notice entries follow HealthBridge’s structure. About uplAIvel carries the shared abdt branding and provides the source code license, third-party notices and model provenance.
+The header has the app icon on the left, the uplAIvel wordmark and tagline in the centre and the menu icon on the right. The home screen shows voice activation and offers setup when needed. Additional settings, diagnostics and test tools are revealed through Developer options. The privacy, contact and legal notice entries follow HealthBridge’s structure. About uplAIvel carries the shared abdt branding and provides the source code license, third-party notices and model provenance.
 
 The menu uses labelled controls, accessible headings and scalable text. The status view supports screen-reader announcements.
 
