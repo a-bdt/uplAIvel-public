@@ -1,8 +1,14 @@
 # uplAIvel development changelog
 
-uplAIvel tests starting a voice conversation with the AI app you already use. The entries below describe internal Android test builds and selected device checks through **v0.44 (Build 44)**. Public Android downloads are not available at this stage.
+uplAIvel tests starting a voice conversation with the AI app you already use. The entries below describe internal Android test builds and selected device checks through **v0.45 (Build 45)**. Public Android downloads are not available at this stage.
 
-[Project overview](README.md) · [Deutsch zum aktuellen Build](RELEASE-NOTES-Build44.md)
+[Project overview](README.md) · [Deutsch zum aktuellen Build](RELEASE-NOTES-Build45.md)
+
+## v0.45 · Build 45 · Internal testing
+
+[English release notes](RELEASE-NOTES-Build45-EN.md) · [Deutsche Versionshinweise](RELEASE-NOTES-Build45.md)
+
+Discarding a recording returns to the same recording prompt. Individual control recordings can be replaced, and ZIPA identifies a control that matches the enrolled wake phrase.
 
 ## v0.44 · Build 44 · Internal testing
 
