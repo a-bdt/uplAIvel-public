@@ -5,17 +5,17 @@
 
 # What you can do with uplAIvel
 
-**Android · v0.42 · Build 42 · Internal testing**
+**Android · v0.44 · Build 44 · Internal testing**
 
-uplAIvel aims to make the AI app you already use your personal **voice-activated AI assistant**. The private Android prototype tests starting ChatGPT Voice with a phrase enrolled on the device. Build 42 provides a large wake-phrase tile and direct access to privacy, about, legal notice and help. The on-device ZIPA detector for “Hey Chatty” remains in internal testing. Free choice of a personal spoken wake phrase remains a development goal.
+uplAIvel aims to make the AI app you already use your personal **voice-activated AI assistant**. The private Android prototype tests starting ChatGPT Voice with a phrase enrolled on the device. Build 44 tests guided on-device enrolment for “Hey Chatty”, continuous listening and automatic Bluetooth microphone selection. Free choice of a personal spoken wake phrase remains a development goal.
 
-[Development history](CHANGELOG.md) · [Build 42 release notes](RELEASE-NOTES-Build42-EN.md) · [FAQ](FAQ.md) · [Privacy in English](PRIVACY-EN.md) · [Datenschutz](PRIVACY-DE.md) · [Legal notice / Impressum](IMPRINT.md) · [Licenses / Lizenzen](LICENSES.md)
+[Development history](CHANGELOG.md) · [Build 44 release notes](RELEASE-NOTES-Build44-EN.md) · [FAQ](FAQ.md) · [Privacy in English](PRIVACY-EN.md) · [Datenschutz](PRIVACY-DE.md) · [Legal notice / Impressum](IMPRINT.md) · [Licenses / Lizenzen](LICENSES.md)
 
 ## Deutsch
 
 *Digitale Werkzeuge by abdt*
 
-uplAIvel soll die KI-Anwendung, die du bereits nutzt, zu deinem persönlichen **KI-Assistenten auf Zuruf** machen. Der private Android-Prototyp prüft den Sprachstart von ChatGPT mit einer lokal eingelernten Aktivierungsphrase. Build 42 bietet eine große Weckruf-Kachel und direkten Zugang zu Datenschutz, App-Informationen, Impressum und Hilfe. Die lokale ZIPA-Erkennung für „Hey Chatty“ läuft im internen Test. Die frei eingesprochene persönliche Aktivierungsphrase bleibt ein Entwicklungsziel. [Versionshinweise zu Build 42](RELEASE-NOTES-Build42.md)
+uplAIvel soll die KI-Anwendung, die du bereits nutzt, zu deinem persönlichen **KI-Assistenten auf Zuruf** machen. Der private Android-Prototyp prüft den Sprachstart von ChatGPT mit einer lokal eingelernten Aktivierungsphrase. Build 44 erprobt die geführte Einrichtung für „Hey Chatty“, den Dauerbetrieb und den automatischen Wechsel zum Bluetooth-Mikrofon. Die frei eingesprochene persönliche Aktivierungsphrase bleibt ein Entwicklungsziel. [Versionshinweise zu Build 44](RELEASE-NOTES-Build44.md)
 
 ## Project overview / Produktbeschreibung
 
@@ -30,7 +30,9 @@ Die geplante App-Anbindung soll Aufträge an die von dir freigegebenen Apps übe
 
 ## Development status / Entwicklungsstand
 
-The Android app is in internal testing. The shared ZIPA detection core recognized 39 of 40 wake phrases during offline replay, with zero triggers on 45 controls. Live acceptance is pending. See the [development history](CHANGELOG.md) for the status of each build.
+The Fold opened ChatGPT Voice on a spoken “Hey Chatty” in Build 43. In Build 44, the Fold confirmed automatic routing to the Soundcore microphone. Hands-free use with the headset remains under test. See the [development history](CHANGELOG.md) for device results.
+
+Build 43 hat ChatGPT auf dem Fold per „Hey Chatty“ im Sprachmodus geöffnet. Build 44 hat das Soundcore-Mikrofon automatisch verwendet. Der freihändige Start mit dem Headset wird weiter geprüft. [Entwicklungsverlauf](CHANGELOG.md)
 
 Die Android-App befindet sich im internen Test. Der gemeinsame ZIPA-Erkennungskern erkannte bei der Offline-Wiedergabe 39 von 40 Ansprachen und löste bei 45 Kontrollen keinmal aus. Die Abnahme im Livebetrieb steht aus.
 

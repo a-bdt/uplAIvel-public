@@ -1,8 +1,20 @@
 # uplAIvel development changelog
 
-uplAIvel tests starting a voice conversation with the AI app you already use. The entries below describe internal Android test builds and selected device checks through **v0.42 (Build 42)**. Public Android downloads are not available at this stage.
+uplAIvel tests starting a voice conversation with the AI app you already use. The entries below describe internal Android test builds and selected device checks through **v0.44 (Build 44)**. Public Android downloads are not available at this stage.
 
-[Project overview](README.md) · [Deutsch zum aktuellen Build](RELEASE-NOTES-Build42.md)
+[Project overview](README.md) · [Deutsch zum aktuellen Build](RELEASE-NOTES-Build44.md)
+
+## v0.44 · Build 44 · Internal testing
+
+[English release notes](RELEASE-NOTES-Build44-EN.md) · [Deutsche Versionshinweise](RELEASE-NOTES-Build44.md)
+
+Added guided enrolment for “Hey Chatty” on fresh installations, continuous listening and automatic Bluetooth microphone selection. The Fold confirmed the Soundcore recording route and separate profile. Live headset validation remains open.
+
+## v0.43 · Build 43 · Internal testing
+
+[English release notes](RELEASE-NOTES-Build43-EN.md) · [Deutsche Versionshinweise](RELEASE-NOTES-Build43.md)
+
+ZIPA was used for both validation and wake-phrase detection on the Fold with existing recordings. In a live check, saying “Hey Chatty” with the screen off opened ChatGPT Voice. Opening ChatGPT from its app icon kept a new chat in text mode.
 
 ## v0.42 · Build 42 · Internal testing
 
