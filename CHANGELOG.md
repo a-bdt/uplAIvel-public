@@ -1,8 +1,16 @@
 # uplAIvel development changelog
 
-uplAIvel tests starting a voice conversation with the AI app you already use. The entries below describe internal Android test builds and selected device checks through **v0.41 (Build 41)**. Public Android downloads are not available at this stage.
+uplAIvel tests starting a voice conversation with the AI app you already use. The entries below describe internal Android test builds and selected device checks through **v0.42 (Build 42)**. Public Android downloads are not available at this stage.
 
-[Project overview](README.md) · [Deutsch zum aktuellen Build](RELEASE-NOTES-Build41.md)
+[Project overview](README.md) · [Deutsch zum aktuellen Build](RELEASE-NOTES-Build42.md)
+
+## v0.42 · Build 42 · Internal testing
+
+[English release notes](RELEASE-NOTES-Build42-EN.md) · [Deutsche Versionshinweise](RELEASE-NOTES-Build42.md)
+
+A large wake-phrase tile sits above direct home-screen buttons for Privacy, About, Legal notice and Help & contact. Internal developer tools open from About. The update on the Fold passed twelve automated device checks, including keyboard navigation, 200 percent system text, a simulated 320 dp window and landscape navigation.
+
+The [FAQ](FAQ.md) describes device locking and how to end an active AI session if you lose your phone.
 
 ## v0.41 · Build 41 · Internal testing
 
